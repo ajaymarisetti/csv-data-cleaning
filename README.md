@@ -27,3 +27,18 @@ A beginner-friendly data cleaning project using Python and Pandas.
 
 ## Author
 Ajay Marisetti
+
+
+## Challenges and Solutions
+
+### Problem
+The dataset contained missing values in the Age, Salary and City columns.
+
+### Solution
+I used Pandas to identify and handle missing values before exporting the cleaned dataset.
+
+### What I Learned
+- Identifying missing values using Pandas.
+- Handling missing numerical and categorical data.
+- Validating data after cleaning.
+- Exporting cleaned data into a CSV file.
