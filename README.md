@@ -1,0 +1,29 @@
+
+# CSV Data Cleaning Using Python
+
+A beginner-friendly data cleaning project using Python and Pandas.
+
+## Features
+- Detect missing values
+- Remove duplicate records
+- Fill missing ages using mean
+- Fill missing salaries using median
+- Replace missing cities with "Unknown"
+- Export and validate cleaned data
+
+## Technologies Used
+- Python
+- Pandas
+
+## Project Files
+- `employees.csv` - Original sample dataset
+- `cleaning.py` - Data cleaning script
+- `cleaned_employees.csv` - Cleaned dataset
+
+## How to Run
+
+1. Install Pandas: `pip install pandas`
+2. Run the script: `python cleaning.py`
+
+## Author
+Ajay Marisetti
