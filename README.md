@@ -42,3 +42,28 @@ I used Pandas to identify and handle missing values before exporting the cleaned
 - Handling missing numerical and categorical data.
 - Validating data after cleaning.
 - Exporting cleaned data into a CSV file.
+
+## 📊 Employee Salary Visualization
+
+The following chart compares employee salaries using
+Matplotlib and the cleaned dataset.
+
+![Employee Salary Analysis](employee_salary.png)
+
+## 📈 Key Insights
+
+| Metric | Value |
+|--------|-------|
+| Total Employees | 4 |
+| Highest Salary | ₹40,000 |
+| Lowest Salary | ₹30,000 |
+| Average Salary | ₹35,000 |
+| Total Salary | ₹1,40,000 |
+
+Note: One missing salary was filled during data cleaning.
+
+## Technologies Used
+
+- Python
+- Pandas
+- Matplotlib
